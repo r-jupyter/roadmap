@@ -1,0 +1,30 @@
+name: Proposal
+description: A new extension, or an idea that spans several projects.
+labels: [proposal, exploring]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rough is fine. A proposal is a place to think in the open: you don't commit to building it.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What it is, and who it is for.
+    validations:
+      required: true
+  - type: textarea
+    id: needs
+    attributes:
+      label: What it needs
+      description: From the kernel, hera, a frontend, or a protocol. Say what exists already, if you know.
+  - type: textarea
+    id: unknowns
+    attributes:
+      label: What we don't know yet
+      description: Open questions, alternatives, and how it would work in JupyterLite.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Issues, projects or prior art in Jupyter or other editors.
