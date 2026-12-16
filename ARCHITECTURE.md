@@ -64,5 +64,6 @@ kernel's machine don't.
 - MIME types and comm targets defined in this ecosystem use the
   `r-jupyter` name, for example `application/vnd.r-jupyter.error+json`.
 
-**Open:** the issues of this repository labelled `exploring`. Each says
-what is not decided yet.
+**Open:** the issues of this repository labelled `exploring`, which
+include both proposals and requests for kernel capabilities. Each says
+what is not decided yet. Look there before opening a new one.

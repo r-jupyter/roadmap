@@ -30,6 +30,12 @@ responsible for, and the principles behind the split.
 ## Where to open an issue
 
 - **A bug, or a feature of one project:** that project's issues.
+- **A bug you can reproduce but can't place:** for example a widget that
+  works in JupyterLab but stays blank in JupyterLite, which could come
+  from the R package, the frontend extension, hera or the kernel. Open a
+  [plain issue](https://github.com/r-jupyter/roadmap/issues/new) here,
+  with the projects and environment involved. We link the issue in the
+  project concerned once it is found.
 - **A capability the kernel is missing** for something you are building
   (an event, a message, access to some state): open a
   [kernel capability](https://github.com/r-jupyter/roadmap/issues/new?template=capability.yml)
@@ -60,18 +66,23 @@ shape. It then moves to:
 
 - **an issue in an existing repository**, when it belongs to one
   (a capability of hera or xeus-r, for example);
+- **issues in several repositories**, when each has a part to do: an
+  event in the kernel, its API in hera, its use in a frontend extension.
+  The roadmap issue links to each and stays open while shared decisions
+  remain, such as the protocol between them or the order of the work;
 - **a repository of its own**, whoever maintains it and wherever it
   lives. Extensions have their own maintainers and their own releases.
 
-The roadmap issue then links to where the work happens, and is closed.
-No repository is created ahead of a concrete need.
+The roadmap issue links to where the work happens, and is closed once
+that work can go on without it. No repository is created ahead of a
+concrete need.
 
 ## Labels
 
 | Label | Meaning |
 | --- | --- |
 | `proposal` | A new extension or initiative |
-| `capability` | Something extensions need from the kernel or hera |
+| `capability` | Something extensions need from the kernel or hera. Labelled `exploring` too until it is decided |
 | `exploring`, `direction`, `graduated`, `parked` | Where a proposal stands |
 | `kernel`, `hera`, `frontend`, `protocol` | Which part it involves |
 | `webassembly` | Concerns the WebAssembly kernel (JupyterLite) |

@@ -1,6 +1,6 @@
 name: Kernel capability
 description: Something an extension needs from xeus-r or hera.
-labels: [capability]
+labels: [capability, exploring]
 body:
   - type: textarea
     id: building
