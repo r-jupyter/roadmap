@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A bug or feature of the kernel
+    url: https://github.com/jupyter-xeus/xeus-r/issues
+    about: xeus-r, the Jupyter kernel for R.
+  - name: A bug or feature of hera
+    url: https://github.com/r-jupyter/hera/issues
+    about: hera, the R package for extending the kernel.

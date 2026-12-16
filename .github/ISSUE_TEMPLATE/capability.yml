@@ -1,0 +1,23 @@
+name: Kernel capability
+description: Something an extension needs from xeus-r or hera.
+labels: [capability, exploring]
+body:
+  - type: textarea
+    id: building
+    attributes:
+      label: What you are building
+      description: Link to it if it exists, even as a sketch.
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing
+      description: The event, message, state or function you need, and how you work around it today.
+    validations:
+      required: true
+  - type: textarea
+    id: environments
+    attributes:
+      label: Where it is needed
+      description: Native kernel, JupyterLite, or both.

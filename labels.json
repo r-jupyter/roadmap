@@ -1,0 +1,14 @@
+[
+  {"name": "proposal", "color": "5319e7", "description": "A new extension or initiative"},
+  {"name": "capability", "color": "1d76db", "description": "Something extensions need from the kernel or hera"},
+  {"name": "exploring", "color": "fbca04", "description": "Open for discussion"},
+  {"name": "direction", "color": "0e8a16", "description": "Agreed direction, not a commitment to build"},
+  {"name": "graduated", "color": "c2e0c6", "description": "Has a home of its own, linked from the issue"},
+  {"name": "parked", "color": "d4c5f9", "description": "Not now; the issue says why"},
+  {"name": "kernel", "color": "bfdadc", "description": "Involves xeus-r"},
+  {"name": "hera", "color": "bfdadc", "description": "Involves hera"},
+  {"name": "frontend", "color": "bfdadc", "description": "Involves a JupyterLab or other frontend extension"},
+  {"name": "protocol", "color": "bfdadc", "description": "Involves a protocol between R and a frontend"},
+  {"name": "webassembly", "color": "f9d0c4", "description": "Concerns the WebAssembly kernel (JupyterLite)"},
+  {"name": "documentation", "color": "0075ca", "description": "Documentation across projects"}
+]
