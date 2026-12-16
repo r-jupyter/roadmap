@@ -35,6 +35,16 @@ existing protocols that don't depend on R, and frontend components that
 other kernels can reuse. A frontend extension that knows nothing of R can
 serve other languages too.
 
+**R-first, not R-only.** R doesn't only have to catch up with Python in
+Jupyter: where neither has a way to do something, R can lead. When an
+experiment finds such a gap, we build the capability for any kernel, driven
+by R: a frontend extension that doesn't know which language it talks to, a
+protocol documented on its own, with JSON payloads and no R-specific
+representation, and an idiomatic R package on top. A short demonstration in
+another language, such as Python over `comm`, checks that nothing R-specific
+slipped in, without committing us to maintain a package for that language.
+What works can then be proposed to the wider Jupyter community.
+
 **Native and WebAssembly alike.** The same extension should work in
 JupyterLab with a native kernel and in JupyterLite. Comms and MIME
 bundles work in both; local sockets, files and HTTP servers on the
@@ -63,6 +73,7 @@ kernel's machine don't.
 - hera calls the kernel through versioned capabilities.
 - MIME types and comm targets defined in this ecosystem use the
   `r-jupyter` name, for example `application/vnd.r-jupyter.error+json`.
+  The name says who defines them, not which kernels may use them.
 
 **Open:** the issues of this repository labelled `exploring`, which
 include both proposals and requests for kernel capabilities. Each says
