@@ -17,6 +17,7 @@ anything, and neither do we.
 | [hera](https://github.com/r-jupyter/hera) | The R package for extending the kernel: rich representations, display, comms, cell options, a mock kernel for tests | [hera issues](https://github.com/r-jupyter/hera/issues) |
 | [jupyter.htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets) and [jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget) | htmlwidgets as live widgets: the R package and the JupyterLab extension | Their own issues |
 | [jupyterlab-r-errors](https://github.com/r-jupyter/jupyterlab-r-errors) | R errors and backtraces as panels | Its own issues |
+| [jupyter.notifications](https://github.com/r-jupyter/jupyter.notifications) and [jupyterlab-r-notifications](https://github.com/r-jupyter/jupyterlab-r-notifications) | Notifications from R, shown by JupyterLab's own notification system: the R package, which documents the protocol for any frontend, and the JupyterLab extension (experiment, #7) | Their own issues |
 | [jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress) | Progress of R code, on the cell and in the status bar (design stage) | Its own issues |
 | [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base), [.controls](https://github.com/r-jupyter/jupyter.widgets.controls), [.generate](https://github.com/r-jupyter/jupyter.widgets.generate) | Jupyter widgets from R (proofs of concept) | Their own issues |
 
