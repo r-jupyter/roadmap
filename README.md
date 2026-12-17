@@ -22,8 +22,9 @@ anything, and neither do we.
 | [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base), [.controls](https://github.com/r-jupyter/jupyter.widgets.controls), [.generate](https://github.com/r-jupyter/jupyter.widgets.generate) | Jupyter widgets from R (proofs of concept) | Their own issues |
 
 An extension doesn't need to live in the r-jupyter organisation to be
-part of the ecosystem. If you build one, open an issue to have it listed
-here.
+part of the ecosystem. [Creating an extension](EXTENSIONS.md) says how to
+build one, core or third-party. If you build one, open an issue to have it
+listed here.
 
 The [architecture](ARCHITECTURE.md) page says what each part is
 responsible for, and the principles behind the split.
